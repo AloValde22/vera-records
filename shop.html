@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | VERA Records</title>
+    <link rel="icon" href="assets/vera-icon.webp">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <img src="assets/vera-logo.webp" alt="VERA Records">
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+            aria-expanded="false" aria-controls="navigation">MENU +</button>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="artists.html">Artists</a>
+            <a href="releases.html">Releases</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <p class="eyebrow">VERA Records | Merchandise</p>
+            <h1>The Collection<span class="accent"></span></h1>
+            <p>Wear the sound. Carry the culture.</p>
+        </section>
+
+        <section class="section shop-section">
+
+            <div class="shop-toolbar">
+                <div class="filters" aria-label="Filter products">
+                    <button class="filter-button active"
+                        data-filter="all" aria-pressed="true">All</button>
+
+                    <button class="filter-button"
+                        data-filter="apparel" aria-pressed="false">Apparel</button>
+
+                    <button class="filter-button"
+                        data-filter="accessories" aria-pressed="false">Accessories</button>
+
+                    <button class="filter-button"
+                        data-filter="vinyl" aria-pressed="false">Vinyl</button>
+                </div>
+
+                <span id="product-count" class="small-label"
+                    aria-live="polite">04 Items</span>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card" data-category="apparel">
+                    <button class="product-open"
+                        data-name="VERA Crewneck"
+                        data-image="assets/crewneck.webp"
+                        data-description="A black crewneck featuring the VERA monogram on the front and the signature chrome wordmark across the back."
+                        data-type="Apparel">
+
+                        <div class="image-wrap product-image">
+                            <img src="assets/crewneck.webp"
+                                alt="VERA crewneck front and back">
+                            <span class="product-hover">View Details +</span>
+                        </div>
+
+                        <div class="card-meta">
+                            <div>
+                                <h3>VERA Crewneck</h3>
+                                <p>Apparel</p>
+                            </div>
+                            <span></span>
+                        </div>
+                    </button>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <button class="product-open"
+                        data-name="Devil Horn Beanie"
+                        data-image="assets/beanie.webp"
+                        data-description="A black ribbed beanie with devil horn detailing and the signature VERA wordmark."
+                        data-type="Accessories">
+
+                        <div class="image-wrap product-image">
+                            <img src="assets/beanie.webp"
+                                alt="VERA devil horn beanie">
+                            <span class="product-hover">View Details +</span>
+                        </div>
+
+                        <div class="card-meta">
+                            <div>
+                                <h3>Devil Horn Beanie</h3>
+                                <p>Accessories</p>
+                            </div>
+                            <span></span>
+                        </div>
+                    </button>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <button class="product-open"
+                        data-name="VERA Tote"
+                        data-image="assets/tote.webp"
+                        data-description="A black tote featuring the oversized chrome VERA monogram and lavender star accent."
+                        data-type="Accessories">
+
+                        <div class="image-wrap product-image">
+                            <img src="assets/tote.webp"
+                                alt="VERA black tote bag">
+                            <span class="product-hover">View Details +</span>
+                        </div>
+
+                        <div class="card-meta">
+                            <div>
+                                <h3>VERA Tote</h3>
+                                <p>Accessories</p>
+                            </div>
+                            <span></span>
+                        </div>
+                    </button>
+                </article>
+
+                <article class="product-card" data-category="vinyl" id="vinyl">
+                    <button class="product-open"
+                        data-name="MARGO — UNFILTERED"
+                        data-image="assets/unfiltered.webp"
+                        data-description="A limited-edition chrome vinyl pressing featuring MARGO's UNFILTERED artwork. An exclusive physical release from VERA Records."
+                        data-type="Limited Edition Vinyl">
+
+                        <div class="image-wrap product-image">
+                            <img src="assets/unfiltered.webp"
+                                alt="MARGO UNFILTERED chrome vinyl">
+                            <span class="product-tag">Limited Edition</span>
+                            <span class="product-hover">View Details +</span>
+                        </div>
+
+                        <div class="card-meta">
+                            <div>
+                                <h3>MARGO — UNFILTERED</h3>
+                                <p>Chrome Vinyl</p>
+                            </div>
+                            <span></span>
+                        </div>
+                    </button>
+                </article>
+
+            </div>
+
+            <p class="catalog-note">
+                VERA merchandise collection is a concept line and is not currently available for purchase. All items are for display purposes only.
+            </p>
+
+        </section>
+
+        <!-- PRODUCT DETAILS -->
+
+        <dialog id="product-dialog" aria-labelledby="dialog-name">
+
+            <button class="dialog-close"
+                aria-label="Close product details">&times;</button>
+
+            <div class="dialog-grid">
+                <img id="dialog-image" src="assets/crewneck.webp" alt="">
+
+                <div class="dialog-content">
+                    <p class="eyebrow" id="dialog-type"></p>
+                    <h2 id="dialog-name">Product Details</h2>
+                    <p id="dialog-description"></p>
+
+                    <p class="small-label">
+                        VERA Records / Official Collection
+                    </p>
+
+                    <p class="muted">
+                        Concept merchandise. Not currently available for purchase.
+                    </p>
+                </div>
+            </div>
+
+        </dialog>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div>
+                <img class="footer-logo" src="assets/vera-icon.webp"
+                    alt="VERA">
+                <h2>Sounds Better<br>After Dark.</h2>
+            </div>
+
+            <div class="footer-links">
+                <a href="artists.html">Artists</a>
+                <a href="releases.html">Releases</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 VERA Records</span>
+            <span>Independent by nature.</span>
+            <a href="#">Back to top</a>
+        </div>
+    </footer>
+
+</body>
+</html>
